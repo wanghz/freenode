@@ -3198,13 +3198,6 @@ proxies:
   skip-cert-verify: true
   sni: www.bing.com,kr,kr,kr
   type: hysteria2
-- name: hysteria2-2184069172
-  password: 1927605e-0956-4693-bab1-9f083afb8ee6
-  port: 54183
-  server: volgawavegrid.top
-  skip-cert-verify: false
-  sni: volgawavegrid.top
-  type: hysteria2
 - name: hysteria2-2184084502
   password: cd58c42a-e77c-4fba-8664-e1f15c8db26d
   port: 54183
@@ -3253,6 +3246,27 @@ proxies:
   server: 40.119.237.233
   skip-cert-verify: true
   sni: admin.blob.core.windows.net
+  type: hysteria2
+- name: hysteria2-2185585327
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46%252cjp
+  type: hysteria2
+- name: hysteria2-2185585333
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com%252cjp%252cjp
+  type: hysteria2
+- name: hysteria2-2185585343
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com%252525252cjp
   type: hysteria2
 proxy-groups:
 - interval: 300
@@ -3715,7 +3729,6 @@ proxy-groups:
   - hysteria2-2183431076
   - hysteria2-2183584905
   - hysteria2-2183667479
-  - hysteria2-2184069172
   - hysteria2-2184084502
   - hysteria2-2184498401
   - hysteria2-2184612891
@@ -3723,6 +3736,9 @@ proxy-groups:
   - hysteria2-2184939770
   - hysteria2-2184939808
   - hysteria2-2185162109
+  - hysteria2-2185585327
+  - hysteria2-2185585333
+  - hysteria2-2185585343
   type: url-test
   url: https://www.gstatic.com/generate_204
 - name: select
@@ -4185,7 +4201,6 @@ proxy-groups:
   - hysteria2-2183431076
   - hysteria2-2183584905
   - hysteria2-2183667479
-  - hysteria2-2184069172
   - hysteria2-2184084502
   - hysteria2-2184498401
   - hysteria2-2184612891
@@ -4193,6 +4208,9 @@ proxy-groups:
   - hysteria2-2184939770
   - hysteria2-2184939808
   - hysteria2-2185162109
+  - hysteria2-2185585327
+  - hysteria2-2185585333
+  - hysteria2-2185585343
   type: select
 rules:
 - MATCH,select
